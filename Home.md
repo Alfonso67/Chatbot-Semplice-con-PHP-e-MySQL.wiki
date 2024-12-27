@@ -6,5 +6,5 @@ This guide provides a general overview of how to create a chatbot using PHP and 
 
 For a detailed, step-by-step explanation, check out my ebook available on Amazon:
 
-    👉 [Italian Version](https://www.amazon.it/dp/B0DJQTQXBT)
-    👉 [International Version](https://www.amazon.it/dp/B0DRNRZ3DT)
+    [Italian Version](https://www.amazon.it/dp/B0DJQTQXBT)
+    [International Version](https://www.amazon.it/dp/B0DRNRZ3DT)
