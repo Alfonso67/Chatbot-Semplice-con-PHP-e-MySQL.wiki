@@ -1,10 +1,10 @@
- # **Chatbot Semplice con PHP e MySQL**
+# **Simple Chatbot with PHP and MySQL**
 
 
-Benvenuto al Wiki ufficiale del progetto Chatbot Semplice con PHP e MySQL!
-Questa guida offre una panoramica generale su come creare un chatbot utilizzando PHP e MySQL.
+Welcome to the official Wiki of the Simple Chatbot with PHP and MySQL project!
+This guide provides a general overview of how to create a chatbot using PHP and MySQL.
 
-Per una spiegazione dettagliata, passo-passo, consulta il mio ebook disponibile su Amazon:
+For a detailed, step-by-step explanation, check out my ebook available on Amazon:
 
-    👉 [Versione italiana](https://www.amazon.it/dp/B0DJQTQXBT)
-    👉 [Versione internazionale](https://www.amazon.it/dp/B0DRNRZ3DT)
+    👉 [Italian Version](https://www.amazon.it/dp/B0DJQTQXBT)
+    👉 [International Version](https://www.amazon.it/dp/B0DRNRZ3DT)
