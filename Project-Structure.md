@@ -1,6 +1,7 @@
-**Project Structure** The project is organized into three main parts:
+**Project Structure** 
+The project is organized into three main parts:
 
-    MySQL Database
+   MySQL Database
         Configure a table to store questions and answers.
         Insert sample data to test the chatbot.
 
