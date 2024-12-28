@@ -1,9 +1,8 @@
 **Requirements**
 
-  ** Knowledge:**  
+  **Knowledge**:
    Basic familiarity with PHP, SQL, and HTML.
-
-    **Tools:**
+    **Tools**:
         PHP 7.x or higher
         MySQL 5.x or higher
         Local server (e.g., XAMPP or WAMP)
