@@ -12,7 +12,7 @@ The project is organized into three main parts:
     User Interface (HTML, CSS, JS)
         Design a simple interface to interact with the chatbot.
 
-Detailed instructions and source code can be found in the ebook:
-
-    [Italian Version](https://www.amazon.it/dp/B0DJQTQXBT)
+Detailed instructions and source code can be found in the ebook:[Italian Version](https://www.amazon.it/dp/B0DJQTQXBT)
     [International Version](https://www.amazon.it/dp/B0DRNRZ3DT)
+
+    
