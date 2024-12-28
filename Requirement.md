@@ -1,6 +1,8 @@
-**************Requirements**
+**Requirements**
 
-   ** Knowledge:** Basic familiarity with PHP, SQL, and HTML.
+  ** Knowledge:**  
+   Basic familiarity with PHP, SQL, and HTML.
+
     **Tools:**
         PHP 7.x or higher
         MySQL 5.x or higher
