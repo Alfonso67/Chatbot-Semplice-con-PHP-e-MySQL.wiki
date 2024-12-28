@@ -3,4 +3,4 @@
 * [Introduction](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki/_new#introduction)
 * [Requirements](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki/Requirement)
 * [Project Structure](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki/Project-Structure)
-* [Further Reading](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki/_new#further-reading)
+* [Further Reading](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki/Further-Reading)
