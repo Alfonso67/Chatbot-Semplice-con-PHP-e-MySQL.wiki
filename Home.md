@@ -1,4 +1,5 @@
- 
+|Home| |Table of Contents| |Introduction| |Requirements| |Project Structure| |Further Reading| |Final Note|
+*** 
 Simple Chatbot with PHP and MySQL
 
 Welcome to the official Wiki of the Simple Chatbot with PHP and MySQL project!
