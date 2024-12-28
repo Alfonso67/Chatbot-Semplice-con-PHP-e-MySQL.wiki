@@ -1,4 +1,4 @@
-|[Home](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki)| |[Table of Contents](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki/Table-of-Contents)|
+|[Home](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki)| |[Table of Contents](https://github.com/Alfonso67/Chatbot-Semplice-con-PHP-e-MySQL/wiki/Table-of-Contents)| |
 *** 
 Simple Chatbot with PHP and MySQL
 
