@@ -12,7 +12,7 @@
 
 
 
-Detailed instructions and source code can be found in the ebook:[Italian Version](https://www.amazon.it/dp/B0DJQTQXBT)
-    [International Version](https://www.amazon.it/dp/B0DRNRZ3DT)
+Detailed instructions and source code can be found in the ebook: [Italian Version](https://www.amazon.it/dp/B0DJQTQXBT)
+     [International Version](https://www.amazon.it/dp/B0DRNRZ3DT)
 
     
